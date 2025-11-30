@@ -1,0 +1,14 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+share_old
+main_loop.py
+distraction_detector.py
+shape_predictor_68_face_landmarks.dat
